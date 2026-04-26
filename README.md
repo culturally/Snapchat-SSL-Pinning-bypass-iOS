@@ -12,7 +12,7 @@ Available to bypass latest iOS version and intercept.
 
 ## Info
 
-- Current version which was bypassed: 13.65 (13.65 is private and not for release)
+- Current version which was bypassed: 13.79 
 - You can now intercept all requests
 - iOS Only
 - Tested on iOS 15.4.1
@@ -28,6 +28,7 @@ Available to bypass latest iOS version and intercept.
 
 | Icon | Bundle ID | Version | File Type | Download |
 | ------------------ |:------:|:------:|:------:|:------:|
+| <img src="https://cdn-icons-png.flaticon.com/512/3670/3670166.png" width="20">| [com.toyopagroup.picaboo](https://github.com/culturally/Snapchat-SSL-Pinning-bypass-ios/releases/download/13.79/Snapchat13.79.ipa) | 13.79 | IPA | [Click here](https://github.com/culturally/Snapchat-SSL-Pinning-bypass-ios/releases/download/13.79/Snapchat13.79.ipa) |
 | <img src="https://cdn-icons-png.flaticon.com/512/3670/3670166.png" width="20">| [com.toyopagroup.picaboo](https://github.com/culturally/Snapchat-SSL-Pinning-bypass-ios/releases/download/13.25/Snapchat13.25.ipa) | 13.25 | IPA | [Click here](https://github.com/culturally/Snapchat-SSL-Pinning-bypass-ios/releases/download/13.25/Snapchat13.25.ipa) |
 | <img src="https://cdn-icons-png.flaticon.com/512/3670/3670166.png" width="20">| [com.toyopagroup.picaboo](https://github.com/culturally/Snapchat-SSL-Pinning-bypass-ios/releases/download/11.91/Snapchat11.91.ipa) | 11.91 | IPA | [Click here](https://github.com/culturally/Snapchat-SSL-Pinning-bypass-ios/releases/download/11.91/Snapchat11.91.ipa) |
 
@@ -57,6 +58,6 @@ You can learn and read about SSL Pinning here: https://yinsolutions.org/blogs/ss
 ## Disclaimer
 This project is for educational purposes only. It demonstrates bypassing SSL pinning in binaries, such as those used by Snapchat, to help developers and researchers understand security vulnerabilities.
 
-There is no intent to harm, exploit, or encourage illegal activities. If Instagram/Meta or any other party has concerns, please contact me at 0day@yin.sh, and I will address the issue or take down the project as requested.
+There is no intent to harm, exploit, or encourage illegal activities. If Snap Inc. or any other party has concerns, please contact me at 0day@yin.sh, and I will address the issue or take down the project as requested.
 
 Use of this project is at your own risk; the creator is not responsible for any misuse.
